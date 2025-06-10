@@ -1,8 +1,5 @@
 # Succs-Essentials-Neoforge
-
-# EVERYTHING IS CURRENTLY BEING PORTED FROM FORGE SO BASICALLY NONE OF THE FEATURES EXIST RIGHT NOW
-
-### Requires [Curios API](https://modrinth.com/mod/curios) to run
+Requires [Curios API](https://modrinth.com/mod/curios) to run
 
 
 ### **Succ's Essentials**
