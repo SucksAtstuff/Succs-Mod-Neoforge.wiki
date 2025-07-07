@@ -1,7 +1,3 @@
-Here’s a revised, more polished and wiki-style version of your text:
-
----
-
 ## Gem Ores
 
 The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
