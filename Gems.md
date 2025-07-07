@@ -11,6 +11,10 @@ I’ll let you know as soon as I’ve compiled the full generation details.
 
 The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
 
+Got it! Here's just the **"Naturally Generating Ores"** section with the updated Jaspilite entry, matching your original style:
+
+---
+
 ### Naturally Generating Ores
 
 The following gem ores generate naturally in specific dimensions, along with their typical Y-level distribution, vein sizes, and frequency:
@@ -20,7 +24,7 @@ The following gem ores generate naturally in specific dimensions, along with the
 * **Ruby** – Found in the Nether; a durable gem material that is the third rarest. It generates from **Y 20** to **Y 80** (most common around **Y 50**), with vein size up to **8** and around **three veins per chunk**.
 * **Sunstone** – Found in the Overworld; a very rare gem (tied with Sapphire in rarity). It spawns from **Y 8** to **Y 40** (peak abundance at **Y 24**), forming veins up to **10** ore, with roughly **two veins per chunk**.
 * **Sapphire** – Found in the Overworld; a very rare gem (tied with Sunstone in rarity). It generates from **Y 8** to **Y 40** (most abundant at **Y 24**), with veins up to **10** ore and about **two veins per chunk**.
-* **Jaspilite** – Found in the Overworld; a robust mid-tier gem positioned between **Diamond** and **Netherite**. *(Generation details are still being finalized, but it is expected to be more common than the higher-tier gems.)*
+* **Jaspilite** – Found in the Overworld; a mid-tier gem that is more common than Ancient Debris but rarer than Diamond. It spawns from **Y -16** to **Y 32** (most common around **Y 8**), forming veins of up to **10** ore blocks, with about **four veins per chunk**.
 
 <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/Ores.png" width="300">
 
