@@ -3,10 +3,8 @@
 
 ### Gems
 - [[Gem Ores]]
-  - [[Gem Ores#Naturally-Generating-Ores|Naturally Generating Ores]]
 - [[Dirty Gems]]
 - [[Gem Polishing Table]]
-  - [[Gem Polishing Table#Functionality|Functionality]]
 
 ### Tools & Armour
 - [[Tools]]
@@ -14,9 +12,6 @@
   - [[Malachite]]
   - [[Ruby]]
   - [[Sunstone & Sapphire]]
-    - [[Sunstone & Sapphire#Shared Stats|Shared Stats]]
-    - [[Sunstone & Sapphire#Sunstone|Sunstone]]
-    - [[Sunstone & Sapphire#Sapphire|Sapphire]]
 - [[Armour]]
   - [[Atherium]]
   - [[Malachite]]
