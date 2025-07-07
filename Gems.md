@@ -2,16 +2,27 @@
 
 The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
 
+Great, I’ll review the ore generation configuration in your `worldgen` classes to extract Y-level ranges, vein sizes, and spawn rates for each gem ore. I’ll update the wiki-style section accordingly with accurate data from your code.
+
+I’ll let you know as soon as I’ve compiled the full generation details.
+
+
+## Gem Ores
+
+The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
+
 ### Naturally Generating Ores
 
-The following gem ores generate naturally in specific dimensions:
+The following gem ores generate naturally in specific dimensions, along with their typical Y-level distribution, vein sizes, and frequency:
 
-* **Atherium** – Generates **only in the End**; it is the rarest and most powerful gem.
-* **Malachite** – Generates in the **Overworld**.
-* **Ruby** – Found in the **Nether**.
-* **Sunstone** – Found in the **Overworld**.
-* **Sapphire** – Found in the **Overworld**.
-* **Jaspilite** – Found in the **Overworld**.
+* **Atherium** – Generates only in the End; it is the rarest and most powerful gem. It spawns from **Y -32** up to **Y 16** (most common around **Y -8**), forming veins of up to **5** ore blocks, with only about **one vein per chunk**.
+* **Malachite** – Generates in the Overworld; a strong gem that is the second rarest overall. It occurs between **Y 0** and **Y 48** (peaking near **Y 24**), in clusters up to **10** ore, with roughly **two veins per chunk**.
+* **Ruby** – Found in the Nether; a durable gem material that is the third rarest. It generates from **Y 20** to **Y 80** (most common around **Y 50**), with vein size up to **8** and around **three veins per chunk**.
+* **Sunstone** – Found in the Overworld; a very rare gem (tied with Sapphire in rarity). It spawns from **Y 8** to **Y 40** (peak abundance at **Y 24**), forming veins up to **10** ore, with roughly **two veins per chunk**.
+* **Sapphire** – Found in the Overworld; a very rare gem (tied with Sunstone in rarity). It generates from **Y 8** to **Y 40** (most abundant at **Y 24**), with veins up to **10** ore and about **two veins per chunk**.
+* **Jaspilite** – Found in the Overworld; a robust mid-tier gem positioned between **Diamond** and **Netherite**. *(Generation details are still being finalized, but it is expected to be more common than the higher-tier gems.)*
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/Ores.png" width="300">
 
 ---
 
@@ -37,4 +48,4 @@ The **Gem Polishing Table** is a functional block used to convert **Dirty Gems**
 * **Output**:
 
   * Processes the dirty gem into a **Clean Gem**, stored in a separate output slot (up to 64 items).
-![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/PolishingSunstone.png) ![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/DonePolishingSunstone.png)
+<div> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingSunstone.png" width="300"> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/DonePolishingSunstone.png" width="300"> </div>
