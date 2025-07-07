@@ -14,5 +14,8 @@ When a gem ore of any kind is mined it drops a dirty variant of the gem e.g. "Di
 <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingTableOrtho.png" width="300">
 The Gem polishing table is a new block whichs sole purpose is to turn dirty gems into the useable kind that is needed for all crafting recipes in the mod
 
+It has an inventory input that holds a stack of any dirty gem as well as an input for water either in bucket form or using pipes from any other mod
+it holds a total of 64 buckets of water the output also holds 1 stack of any cleaned gem
+
 
 ### Gem Polishing
