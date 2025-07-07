@@ -8,5 +8,11 @@ Ruby in the nether
 Sunstone & Sapphire in the overworld
 Jaspilite in the overworld
 ## Dirty Gems
+When a gem ore of any kind is mined it drops a dirty variant of the gem e.g. "Dirty Atherium" which you then need to wash using the "Gem Polishing Table" which takes an input of water and any dirty gem where it will then spit out a cleaned version of the gem in this example "Atherium"
+
 ## Gem Polishing Table
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingTableOrtho.png" width="300">
+The Gem polishing table is a new block whichs sole purpose is to turn dirty gems into the useable kind that is needed for all crafting recipes in the mod
+
+
 ### Gem Polishing
