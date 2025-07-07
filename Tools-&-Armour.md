@@ -247,8 +247,6 @@ Polished Sunstone or Sapphire in standard armor shapes</p>
 <hr>
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Perfect — now with the exact effects registered in code, I’ve updated the <strong>Curios</strong> section to include clear, accurate descriptions for each item and its effect. Here's the final version ready for your wiki:</p>
-<hr>
 <h2>Curios</h2>
 <p>Curios are special accessories that grant <strong>permanent passive effects</strong> when equipped. They fit into Curios API slots like <strong>ring</strong>, <strong>bracelet</strong>, or <strong>necklace</strong>, and are <strong>not craftable</strong>. Instead, they are found in <strong>rare dungeon chests</strong> across all dimensions with a <strong>1% chance</strong> per chest.</p>
 <hr>
