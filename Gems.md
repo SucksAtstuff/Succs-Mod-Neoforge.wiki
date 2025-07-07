@@ -37,5 +37,4 @@ The **Gem Polishing Table** is a functional block used to convert **Dirty Gems**
 * **Output**:
 
   * Processes the dirty gem into a **Clean Gem**, stored in a separate output slot (up to 64 items).
-![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/PolishingSunstone.png)
-![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/DonePolishingSunstone.png)
+![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/PolishingSunstone.png) ![](https://github.com/SucksAtstuff/Succs-Mod-Neoforge/blob/master/docs/images/DonePolishingSunstone.png)
