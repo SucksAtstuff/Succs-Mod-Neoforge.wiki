@@ -31,7 +31,7 @@
 
 ### Drops
 
-* **No item drops**—only XP
+* **No item drops**, only XP
 
 ### Technical
 
