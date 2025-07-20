@@ -20,6 +20,8 @@ Two new animals also call this forest home:
 
 With reduced monster spawns, peaceful creatures, and striking scenery, the Shattergrove is the perfect biome for players who want to build in peace, collect rare flora, or just explore somewhere beautiful.
 
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/shattergrove.png" width="500">
+
 ---
 
 ## Venomous Fen
@@ -40,3 +42,5 @@ While the environment sets a tense tone on its own, the real threat comes from t
 Toxic Slimes are aggressive and appear often, especially at night or in dark places. They are the dominant threat in this biome, and players who stick around too long without protection will quickly find themselves overwhelmed. Other hostile mobs, like zombies or skeletons, can appear here too, but the slimes are the main feature.
 
 Overall, the Venomous Fen is one of the most hostile places in the overworld. It is not a good place to settle unless you're looking for a challenge, but it is rich in atmosphere and offers a unique kind of survival experience.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/venomous_fen.png" width="500">
