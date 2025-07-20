@@ -3,7 +3,7 @@
 
 The Shattergrove is a lush, magical forest with a dreamlike atmosphere. From the moment you enter, the environment feels different, brighter, more vibrant, and filled with quiet energy. Purple water glows softly in rivers and lakes, while bright green grass stretches beneath twisted, glowing trees. Tiny shimmering particles drift through the air, adding to the feeling that this forest doesn’t quite belong to the regular world.
 
-Despite the extreme heat — this biome is hot enough to prevent rain entirely — the landscape is alive with vegetation. The Shatterbloom trees are the centerpiece of the forest. These tall, dark-trunked trees with colorful leaf canopies give the biome its name and its unique look. Beneath them, wildflowers of all kinds add bursts of color, including:
+Despite the extreme heat, this biome is hot enough to prevent rain entirely — the landscape is alive with vegetation. The Shatterbloom trees are the centerpiece of the forest. These tall, dark-trunked trees with colorful leaf canopies give the biome its name and its unique look. Beneath them, wildflowers of all kinds add bursts of color, including:
 
 * Allium
 * Blue Orchid
