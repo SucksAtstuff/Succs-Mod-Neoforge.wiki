@@ -23,21 +23,19 @@ With reduced monster spawns, peaceful creatures, and striking scenery, the Shatt
 ---
 
 ## Venomous Fen
+
 The Venomous Fen is a swampy, rotting landscape filled with danger. It's constantly soaked with rain, shrouded in fog, and covered in a thick layer of greenish haze. The water is dark and murky, the air is damp and heavy, and the entire biome feels toxic and unsettling. This isn’t a place you wander into unprepared.
 
 Towering fungal trees known as Mycelial Sporewoods grow throughout the fen, twisting into strange shapes and dripping with glowing vines. The air is full of drifting spores, and visibility is low thanks to the thick fog that clings to the surface. Poison Lilies bloom in small patches across the forest floor, giving off a faint light and reinforcing the biome’s dangerous theme. Mushrooms are also common, adding to the sense that the fen is slowly being overtaken by fungal growth.
 
 This biome is wet and warm, with high rainfall and humid conditions. The sky is always cloudy, and the sounds of dripping water and buzzing insects follow you as you move. The terrain is more stable than it once was. Instead of mud and clay, the fen now uses regular dirt and grass blocks as its surface, making it easier to walk and build on while still keeping the atmosphere dense and overgrown.
 
-While the environment sets a tense tone on its own, the real threat comes from the creatures that lurk within. The Venomous Fen is home to the Toxic Slime, a mutated variant of the vanilla slime that is far more dangerous:
+While the environment sets a tense tone on its own, the real threat comes from the creatures that lurk within. The Venomous Fen is home to the **Toxic Slime**, a mutated variant of the vanilla slime that is far more dangerous:
 
-It poisons players on contact
-
-Its attacks damage your armor, breaking gear more quickly
-
-It emits a passive poison aura that affects anything nearby
-
-Like normal slimes, it splits into smaller versions when killed
+* It poisons players on contact
+* Its attacks damage your armor, breaking gear more quickly
+* It emits a passive poison aura that affects anything nearby
+* Like normal slimes, it splits into smaller versions when killed
 
 Toxic Slimes are aggressive and appear often, especially at night or in dark places. They are the dominant threat in this biome, and players who stick around too long without protection will quickly find themselves overwhelmed. Other hostile mobs, like zombies or skeletons, can appear here too, but the slimes are the main feature.
 
