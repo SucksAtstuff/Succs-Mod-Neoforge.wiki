@@ -25,6 +25,8 @@ Pukekos behave much like chickens or parrots. They can be bred, tempted with a s
 
 Pukekos do not drop anything valuable when killed and are mostly included for atmosphere and charm. They bring sound and motion to the Shattergrove and are ideal companions for peaceful play.
 
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/pukeko.png" width="300">
+
 ---
 
 ## Hedgehog
@@ -49,6 +51,8 @@ Hedgehogs can be bred using fruit, and will follow players holding food. Their s
 * Size: Very small (roughly 0.35 blocks tall)
 
 Hedgehogs are decorative and peaceful creatures. They do not drop unique items or serve a functional role in combat or farming, but they bring a bit of realism and personality to the forest biome.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/hedgehog.png" width="300">
 
 ---
 
@@ -78,3 +82,5 @@ Toxic Slimes spawn in different sizes, with larger ones being tougher and more d
 * Aura: Poisons nearby living entities once per second
 
 Toxic Slimes are a major threat in the Venomous Fen. They require planning and protection to deal with effectively. Their poison and armor damage effects make them much more dangerous than regular slimes, especially in large numbers.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/toxic_slime.png" width="300">
