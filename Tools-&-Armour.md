@@ -38,6 +38,9 @@ Polished Atherium Gems + <strong>Gold Handles</strong> (replace sticks)</p>
 <p>Paxel: Combine Axe, Shovel, Pickaxe + 2 Gold Handles</p>
 </li>
 </ul>
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/AtheriumSet.png" width="450">
+
 <hr>
 <h3>Malachite</h3>
 <ul>
@@ -73,6 +76,9 @@ Same pattern as Atherium tools using <strong>Polished Malachite</strong></p>
 <p>Recipes use Gold Handles instead of sticks</p>
 </li>
 </ul>
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/MalachiteSet.png" width="450">
+
 <hr>
 <h3>Ruby</h3>
 <ul>
@@ -111,6 +117,9 @@ Polished Ruby + Gold Handles</p>
 <p>Hammer / Paxel also available</p>
 </li>
 </ul>
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/RubySet.png" width="450">
+
 <hr>
 <h3>Sunstone &amp; Sapphire</h3>
 <h4>Shared Stats</h4>
@@ -244,6 +253,10 @@ Polished Ruby in standard armor shapes</p>
 </ul>
 <p><strong>Crafting:</strong><br>
 Polished Sunstone or Sapphire in standard armor shapes</p>
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/SapphireSet.png" width="450">
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/SunstoneSet.png" width="450">
+
 <hr>
 <html>
 <body>
