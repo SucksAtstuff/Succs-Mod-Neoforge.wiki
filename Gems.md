@@ -2,15 +2,6 @@
 
 The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
 
-Great, I’ll review the ore generation configuration in your `worldgen` classes to extract Y-level ranges, vein sizes, and spawn rates for each gem ore. I’ll update the wiki-style section accordingly with accurate data from your code.
-
-I’ll let you know as soon as I’ve compiled the full generation details.
-
-
-## Gem Ores
-
-The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
-
 
 ### Naturally Generating Ores
 
