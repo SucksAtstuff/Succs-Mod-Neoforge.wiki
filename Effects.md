@@ -74,4 +74,3 @@
 * **Notes:**
 
   * Intended as a survival aid in extreme heat biomes.
-  * Currently no additional slowdown/hostile debuff is implemented.
