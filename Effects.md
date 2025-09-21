@@ -66,7 +66,7 @@
 ### **Chilling**
 
 * **Category:** Beneficial
-* **Color (suggested):** `#6A5ACD` (to distinguish from Frost Resistance)
+* **Color:** `#008B8B`
 * **Effect:**
 
   * Protects the player from **ambient heat damage** in the **Solarblight Expanse**.
