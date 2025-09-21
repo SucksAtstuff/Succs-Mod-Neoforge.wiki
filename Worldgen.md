@@ -1,9 +1,10 @@
 # Biomes
+
 ## Shattergrove
 
-The Shattergrove is a lush, magical forest with a dreamlike atmosphere. From the moment you enter, the environment feels different, brighter, more vibrant, and filled with quiet energy. Purple water glows softly in rivers and lakes, while bright green grass stretches beneath twisted, glowing trees. Tiny shimmering particles drift through the air, adding to the feeling that this forest doesn’t quite belong to the regular world.
+The **Shattergrove** is a lush, magical forest with a dreamlike atmosphere. Purple water flows in rivers and lakes, bright green grass stretches beneath twisted glowing trees, and tiny shimmering particles drift through the air. The forest feels alive, vibrant, and surreal.
 
-Despite the extreme heat, this biome is hot enough to prevent rain entirely — the landscape is alive with vegetation. The Shatterbloom trees are the centerpiece of the forest. These tall, dark-trunked trees with colorful leaf canopies give the biome its name and its unique look. Beneath them, wildflowers of all kinds add bursts of color, including:
+Despite being technically **hot and arid** (no rainfall), the Shattergrove is packed with vegetation. Its signature trees are the **Shatterblooms** — tall, dark-trunked trees with colorful glowing leaf canopies. Beneath them, wildflowers and grasses add bursts of color, including:
 
 * Allium
 * Blue Orchid
@@ -11,36 +12,67 @@ Despite the extreme heat, this biome is hot enough to prevent rain entirely — 
 * Lily of the Valley
 * Pitcher Plant
 
-Even without rainfall, the Shattergrove doesn’t feel dry or barren. Instead, it’s serene and full of light. It’s also relatively safe — while the biome doesn’t have any unique monsters of its own, vanilla hostile mobs like zombies and skeletons can spawn here at night or in dark places. However, they appear less frequently than in most other biomes, making the Shattergrove a quieter place overall.
+The biome is peaceful compared to others. Vanilla hostile mobs can spawn at night, but they are **less frequent** here than in most other Overworld regions.
 
-Two new animals also call this forest home:
+Unique fauna give the forest its character:
 
-* **Pukekos** are small, bright-colored birds that travel in flocks. They’re harmless and help make the biome feel lively and full of motion.
-* **Hedgehogs** are much rarer but equally peaceful. These tiny, shy creatures move slowly through the underbrush and add charm to the forest floor.
+* **Pukeko** – small, brightly colored birds that wander in flocks, adding motion and sound.
+* **Hedgehog** – tiny, shy animals that move slowly in the underbrush, adding life to the forest floor.
 
-With reduced monster spawns, peaceful creatures, and striking scenery, the Shattergrove is the perfect biome for players who want to build in peace, collect rare flora, or just explore somewhere beautiful.
+With its rare flora, reduced monster spawns, and ambient wildlife, the Shattergrove is ideal for players who want to build or explore in a safe, beautiful setting.
 
-<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/shattergrove.png" width="500">
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/shattergrove.png" width="500">  
 
 ---
 
 ## Venomous Fen
 
-The Venomous Fen is a swampy, rotting landscape filled with danger. It's constantly soaked with rain, shrouded in fog, and covered in a thick layer of greenish haze. The water is dark and murky, the air is damp and heavy, and the entire biome feels toxic and unsettling. This isn’t a place you wander into unprepared.
+The **Venomous Fen** is a swampy, decayed wetland filled with danger. Constant rainfall, thick fog, and a green haze create a toxic and unsettling atmosphere. The water is dark and murky, the ground is sodden, and the air feels heavy with spores.
 
-Towering fungal trees known as Mycelial Sporewoods grow throughout the fen, twisting into strange shapes and dripping with glowing vines. The air is full of drifting spores, and visibility is low thanks to the thick fog that clings to the surface. Poison Lilies bloom in small patches across the forest floor, giving off a faint light and reinforcing the biome’s dangerous theme. Mushrooms are also common, adding to the sense that the fen is slowly being overtaken by fungal growth.
+Towering **Mycelial Sporewood** trees dominate the fen. These twisted fungal trees drip with hanging vines, and glowing spores float in the air. Mushrooms and **Poison Lilies** are common across the floor, adding both beauty and danger.
 
-This biome is wet and warm, with high rainfall and humid conditions. The sky is always cloudy, and the sounds of dripping water and buzzing insects follow you as you move. The terrain is more stable than it once was. Instead of mud and clay, the fen now uses regular dirt and grass blocks as its surface, making it easier to walk and build on while still keeping the atmosphere dense and overgrown.
+The biome is warm, humid, and hostile. It feels alive with buzzing insects and dripping water, while the terrain has been stabilized to use dirt and grass instead of mud — easier to traverse but no less oppressive.
 
-While the environment sets a tense tone on its own, the real threat comes from the creatures that lurk within. The Venomous Fen is home to the **Toxic Slime**, a mutated variant of the vanilla slime that is far more dangerous:
+The main threat is the **Toxic Slime**, a mutated slime variant unique to this biome:
 
-* It poisons players on contact
-* Its attacks damage your armor, breaking gear more quickly
-* It emits a passive poison aura that affects anything nearby
-* Like normal slimes, it splits into smaller versions when killed
+* Applies **Poison II** on hit.
+* Emits a passive **poison aura** that harms anything nearby.
+* Applies **Corrosion**, damaging the player’s armor durability.
+* Splits into smaller slimes when killed.
 
-Toxic Slimes are aggressive and appear often, especially at night or in dark places. They are the dominant threat in this biome, and players who stick around too long without protection will quickly find themselves overwhelmed. Other hostile mobs, like zombies or skeletons, can appear here too, but the slimes are the main feature.
+Other hostile mobs can spawn, but Toxic Slimes are the biome’s defining feature.
 
-Overall, the Venomous Fen is one of the most hostile places in the overworld. It is not a good place to settle unless you're looking for a challenge, but it is rich in atmosphere and offers a unique kind of survival experience.
+The Venomous Fen is one of the harshest Overworld environments. While atmospheric and resource-rich, it is extremely hostile and dangerous to settle in without preparation.
 
-<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/venomous_fen.png" width="500">
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/venomous_fen.png" width="500">  
+
+---
+
+## Crystalfrost Vale
+
+The **Crystalfrost Vale** is a frozen valley biome filled with crystalline beauty. Snow and ice coat the landscape, while frost particles drift through the air. The fog and sky are pale blue, giving the entire biome a cold, ethereal glow.
+
+Its signature trees are **Cryoheart Trees**, tall evergreens with frosty blue leaves and wood. Cryoheart leaves may occasionally yield **Frost Fruit**, which grants **Frost Resistance** when eaten, protecting against powdered snow freezing.
+
+The biome is sparsely vegetated due to the intense cold, but crystalline formations and icy patches dot the terrain. Hostile mob spawns are typical of cold biomes, with **Strays** replacing skeletons. Rare wandering **Snow Golems** may appear as ambient mobs.
+
+The Crystalfrost Vale is harsh and inhospitable but rewards explorers with unique wood, fruit, and the chance to find **Sapphire ore** embedded in exposed icy rock formations.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/crystalfrost_vale.png" width="500">  
+
+---
+
+## Solarblight Expanse
+
+The **Solarblight Expanse** is a scorched desert wasteland under a relentless sun. Vast dunes of blazing orange sand stretch endlessly, broken only by rare **Emberpine Trees**, which provide a unique charred crimson wood set.
+
+The sky and fog are tinted orange, ash particles drift constantly, and there is **no rainfall**. The biome radiates extreme heat, introducing new environmental hazards:
+
+* **Solar Flares** – random bursts of heat that can ignite nearby entities with **True Fire** unless they are protected.
+* **Heat Damage** – standing unprotected in the biome can be deadly. Only **Cooling Gear** (Bikini + Swim Trunks) can prevent it.
+
+The biome is home to the **Scorched Husk**, a fire-immune undead variant. These mobs are immune to all fire and lava damage and have a chance to inflict **True Fire** on hit.
+
+Solarblight Expanse is one of the most dangerous Overworld biomes, demanding preparation and specialized equipment to survive. In exchange, it offers Emberpine wood, loot-bearing **Solar Pillars**, and rare resources.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/solarblight_expanse.png" width="500">  
