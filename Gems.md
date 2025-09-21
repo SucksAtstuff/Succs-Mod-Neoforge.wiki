@@ -2,42 +2,91 @@
 
 The mod currently adds **six unique gem ores**, distributed across the **Overworld**, **Nether**, and **End** dimensions. Each ore has four variants: **Stone**, **Deepslate**, **Netherrack**, and **Endstone**. While not all variants generate naturally, they are available for use, making it easier for datapacks or other mods to enable world generation compatibility.
 
+---
 
 ### Naturally Generating Ores
 
-The following gem ores generate naturally in specific dimensions, along with their typical Y-level distribution, vein sizes, and frequency:
+The following gem ores generate naturally in specific dimensions and biomes. ⚠️ *As of the latest update, some ores no longer generate underground and instead appear in biome-specific **rock formations***.
 
-* **Atherium** – Generates only in the End; it is the rarest and most powerful gem. It spawns from **Y -32** up to **Y 16** (most common around **Y -8**), forming veins of up to **5** ore blocks, with only about **one vein per chunk**.
-* **Malachite** – Generates in the Overworld; a strong gem that is the second rarest overall. It occurs between **Y 0** and **Y 48** (peaking near **Y 24**), in clusters up to **10** ore, with roughly **two veins per chunk**.
-* **Ruby** – Found in the Nether; a durable gem material that is the third rarest. It generates from **Y 20** to **Y 80** (most common around **Y 50**), with vein size up to **8** and around **three veins per chunk**.
-* **Sunstone** – Found in the Overworld; a very rare gem (tied with Sapphire in rarity). It spawns from **Y 8** to **Y 40** (peak abundance at **Y 24**), forming veins up to **10** ore, with roughly **two veins per chunk**.
-* **Sapphire** – Found in the Overworld; a very rare gem (tied with Sunstone in rarity). It generates from **Y 8** to **Y 40** (most abundant at **Y 24**), with veins up to **10** ore and about **two veins per chunk**.
-* **Jaspilite** – Found in the Overworld; a mid-tier gem that is more common than Ancient Debris but rarer than Diamond. It spawns from **Y -16** to **Y 32** (most common around **Y 8**), forming veins of up to **10** ore blocks, with about **four veins per chunk**.
+* **Atherium** – Generates only in the **End**.
 
-<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/Ores.png" width="300">
+  * **Y-levels:** -32 → 16 (most common near -8).
+  * **Vein size:** up to 5.
+  * **Frequency:** \~1 vein per chunk.
+  * **Notes:** The rarest gem in the mod, used for the strongest tools and armor.
+
+* **Malachite** – Generates only in **Venomous Fen** biomes.
+
+  * **Spawns in:** **Rock Formations**, no longer as normal underground ore.
+  * **Notes:** A strong late-game Overworld gem, second only to Atherium.
+
+* **Ruby** – Generates in the **Nether**.
+
+  * **Y-levels:** 20 → 80 (most common near 50).
+  * **Vein size:** up to 8.
+  * **Frequency:** \~3 veins per chunk.
+  * **Notes:** A durable Nether gem material with solid tool and armor stats.
+
+* **Sunstone** – Generates only in **Shattergrove** biomes.
+
+  * **Spawns in:** **Rock Formations**, no longer as normal underground ore.
+  * **Notes:** Paired with Sapphire in rarity; Sunstone gear often ties into heat and fire themes.
+
+* **Sapphire** – Generates only in **Crystalfrost Vale** biomes.
+
+  * **Spawns in:** **Rock Formations**, specifically embedded in **exposed ice** blocks.
+  * **Notes:** Counterpart to Sunstone, tied to cold and frost biomes.
+
+* **Jaspilite** – Generates in the **Overworld**.
+
+  * **Y-levels:** -16 → 32 (most common around 8).
+  * **Vein size:** up to 10.
+  * **Frequency:** \~4 veins per chunk.
+  * **Notes:** A mid-tier gem, stronger than Diamond but weaker than Sunstone/Sapphire.
+
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/Ores.png" width="300">  
 
 ---
 
 ## Dirty Gems
 
-When any gem ore is mined, it drops a **Dirty Gem** (e.g., *Dirty Atherium*). These cannot be used in crafting recipes until they are cleaned. To clean them, players must use the **Gem Polishing Table**, which requires **water** and a dirty gem as input. The result is a **Clean Gem**, such as *Atherium*, which is used in all mod recipes.
+When any gem ore is mined, it drops a **Dirty Gem** (e.g., *Dirty Atherium*). These cannot be used in crafting recipes until they are cleaned.
+
+Players must clean them into **Polished Gems** before use. All tool, weapon, and armor recipes in the mod require **Polished Gems**.
 
 ---
 
 ## Gem Polishing Table
 
-<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingTableOrtho.png" width="300">
+<img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingTableOrtho.png" width="300">  
 
-The **Gem Polishing Table** is a functional block used to convert **Dirty Gems** into their usable, cleaned form. Clean gems are essential for crafting with this mod.
+The **Gem Polishing Table** is a functional block used to convert **Dirty Gems** into their usable, polished form.
 
 ### Functionality
 
 * **Inputs**:
 
-  * Accepts any **Dirty Gem** in its gem input slot (up to 64 items).
-  * Accepts **Water** via buckets or fluid transport systems (from other mods).
-* **Water Capacity**: Holds up to **64 buckets** of water.
+  * Accepts any **Dirty Gem** in its input slot.
+  * Requires **Water** (added via buckets or piping from other mods).
+
+* **Water Use**:
+
+  * Consumes **1 bucket (1000 mB)** of water per polished gem.
+  * The tank holds multiple buckets.
+
 * **Output**:
 
-  * Processes the dirty gem into a **Clean Gem**, stored in a separate output slot (up to 64 items).
-<div> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingSunstone.png" width="300"> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/DonePolishingSunstone.png" width="300"> </div>
+  * Produces the matching **Polished Gem**, stored in the output slot.
+  * The process takes a few seconds to complete.
+
+* **Automation**:
+
+  * Supports hopper/item piping input/output.
+  * Accepts fluid input from compatible fluid transport systems.
+  * Returns empty buckets to the output slot when water is used.
+
+<div> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/PolishingSunstone.png" width="300"> <img src="https://raw.githubusercontent.com/SucksAtstuff/Succs-Mod-Neoforge/master/docs/images/DonePolishingSunstone.png" width="300"> </div>  
+
+---
+
+⚠️ **Note for older worlds**: In chunks generated before the update, Sunstone, Sapphire, and Malachite may still appear underground. New chunks will follow the updated biome/rock formation generation rules.
